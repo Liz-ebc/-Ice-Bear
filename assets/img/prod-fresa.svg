@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <rect width="320" height="200" rx="18" fill="#ffe5ec"/>
+  <circle cx="65" cy="150" r="26" fill="#ffffff" opacity="0.65"/>
+  <rect x="148" y="124" width="22" height="56" rx="10" fill="#f3d5b5" stroke="#8c6d62" stroke-width="2.5"/>
+  <rect x="115" y="18" width="88" height="114" rx="44" fill="#ff9ebb" stroke="#7a687f" stroke-width="3.5"/>
+  <path d="M136 40 L136 102" stroke="#ffe5ec" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="155" cy="48" r="2.5" fill="#fff0f5"/><circle cx="176" cy="68" r="2.5" fill="#fff0f5"/>
+  <circle cx="152" cy="90" r="2.5" fill="#fff0f5"/><circle cx="174" cy="105" r="2.5" fill="#fff0f5"/>
+  <!-- Mini Fresa -->
+  <g transform="translate(212, 118)">
+    <path d="M16 8 C6 8 2 18 16 34 C30 18 26 8 16 8 Z" fill="#ff758f" stroke="#7a687f" stroke-width="2.5"/>
+    <path d="M8 9 L16 14 L24 9" fill="none" stroke="#80ed99" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

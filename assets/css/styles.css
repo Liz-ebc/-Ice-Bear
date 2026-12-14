@@ -1,0 +1,304 @@
+/* ==========================================================================
+   ICE BEAR - Heladería Virtual | Tema Colores Pastel sobre Bootstrap 5.3
+   ========================================================================== */
+
+:root {
+  --ib-pastel-pink: #ffafcc;
+  --ib-pastel-rose: #ff8fab;
+  --ib-pastel-blue: #bde0fe;
+  --ib-pastel-sky: #a2d2ff;
+  --ib-pastel-lavender: #cdb4db;
+  --ib-pastel-mint: #d8f3dc;
+  --ib-pastel-cream: #fff9fb;
+  --ib-plum-text: #594157;
+  --ib-plum-deep: #463245;
+}
+
+body {
+  font-family: 'Poppins', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background-color: var(--ib-pastel-cream);
+  color: var(--ib-plum-text);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+/* Navbar Pastel (.navbar.bg-primary) */
+.navbar-icebear {
+  background: linear-gradient(90deg, #a2d2ff 0%, #cdb4db 50%, #ffafcc 100%) !important;
+  box-shadow: 0 4px 16px rgba(155, 126, 222, 0.18);
+}
+
+.navbar-brand-divider {
+  border-right: 2px solid rgba(89, 65, 87, 0.25);
+  padding-right: 1rem;
+  margin-right: 0.75rem;
+  color: var(--ib-plum-deep) !important;
+}
+
+.navbar-icebear .nav-link {
+  color: var(--ib-plum-deep) !important;
+  font-weight: 600;
+  padding: 0.45rem 1rem !important;
+  border-radius: 50rem;
+  transition: all 0.2s ease-in-out;
+}
+
+.navbar-icebear .nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.55);
+  color: var(--ib-plum-deep) !important;
+}
+
+.navbar-icebear .nav-link.active {
+  background-color: #ffffff !important;
+  color: #b56576 !important;
+  font-weight: 700;
+  box-shadow: 0 2px 8px rgba(89, 65, 87, 0.12);
+}
+
+.btn-pedidos-nav {
+  background-color: #ffffff;
+  color: #b56576;
+  font-weight: 700;
+  border-radius: 50rem;
+  padding: 0.4rem 1.2rem;
+  border: 2px solid #ffffff;
+  box-shadow: 0 2px 8px rgba(89, 65, 87, 0.12);
+  transition: all 0.2s ease;
+}
+
+.btn-pedidos-nav:hover,
+.btn-pedidos-nav.active {
+  background-color: #ffe5ec;
+  color: var(--ib-plum-deep);
+  border-color: #ffe5ec;
+  transform: translateY(-1px);
+}
+
+/* Hero Banner & Carousel Pastel */
+.hero-icebear {
+  background: linear-gradient(135deg, #e8f4ff 0%, #f5ebff 50%, #ffe8f0 100%);
+  border-radius: 1.5rem;
+  border: 2px solid #f3d8e6;
+  overflow: hidden;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: #b56576;
+  border-radius: 50%;
+  padding: 1.15rem;
+  background-size: 55% 55%;
+}
+
+.carousel-indicators [data-bs-target] {
+  background-color: #b56576;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+/* Títulos con líneas laterales (Nuestros Productos) */
+.section-divider-title {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: var(--ib-plum-deep);
+  font-weight: 800;
+}
+
+.section-divider-title::before,
+.section-divider-title::after {
+  content: '';
+  flex: 1;
+  border-bottom: 2px dashed #e5b3fe;
+}
+
+.section-divider-title:not(:empty)::before {
+  margin-right: 1.25rem;
+}
+
+.section-divider-title:not(:empty)::after {
+  margin-left: 1.25rem;
+}
+
+/* Tarjetas de productos Pastel */
+.card-product {
+  border: 2px solid #f2dff0;
+  border-radius: 1.25rem;
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+  background: #ffffff;
+}
+
+.card-product:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 26px rgba(205, 180, 219, 0.35);
+  border-color: #ffafcc;
+}
+
+.card-product img {
+  border-radius: 1rem;
+  object-fit: cover;
+  height: 165px;
+  width: 100%;
+}
+
+.btn-icebear {
+  background: linear-gradient(90deg, #ff8fab 0%, #cdb4db 100%);
+  border: none;
+  color: #ffffff;
+  font-weight: 700;
+  border-radius: 50rem;
+  box-shadow: 0 4px 10px rgba(255, 143, 171, 0.3);
+  transition: all 0.2s ease;
+}
+
+.btn-icebear:hover {
+  background: linear-gradient(90deg, #ff758f 0%, #b892ff 100%);
+  color: #ffffff;
+  transform: scale(1.03);
+}
+
+.btn-outline-icebear {
+  border: 2px solid #cdb4db;
+  color: var(--ib-plum-deep);
+  background-color: #ffffff;
+  font-weight: 600;
+  border-radius: 50rem;
+}
+
+.btn-outline-icebear:hover {
+  background-color: #f3e8ff;
+  border-color: #b892ff;
+  color: var(--ib-plum-deep);
+}
+
+/* Banner de Promociones (.alert.alert-info) */
+.alert-icebear {
+  background: linear-gradient(90deg, #d8f3dc 0%, #e0fbfc 50%, #ffe5ec 100%);
+  border: 2px solid #cdeac0;
+  border-radius: 1.25rem;
+  color: var(--ib-plum-deep);
+}
+
+/* Sidebar Categorías (productos.html) */
+.sidebar-categorias .list-group-item {
+  border: none;
+  border-radius: 0.75rem !important;
+  margin-bottom: 0.4rem;
+  font-weight: 600;
+  color: var(--ib-plum-deep);
+  background-color: #f8edeb;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.sidebar-categorias .list-group-item:hover {
+  background-color: #fcd5ce;
+}
+
+.sidebar-categorias .list-group-item.active {
+  background: linear-gradient(90deg, #ff8fab 0%, #cdb4db 100%);
+  color: #ffffff;
+  font-weight: 700;
+}
+
+/* Encabezados de panel (Destacados, Novedades, Contacto, Pedidos) */
+.panel-header-icebear {
+  background: linear-gradient(90deg, #cdb4db 0%, #ffafcc 100%);
+  color: var(--ib-plum-deep);
+  border-radius: 1rem 1rem 0 0;
+  padding: 0.85rem 1.25rem;
+  font-weight: 800;
+}
+
+.panel-box-icebear {
+  background: #ffffff;
+  border: 2px solid #f2dff0;
+  border-radius: 1.1rem;
+  box-shadow: 0 6px 16px rgba(205, 180, 219, 0.18);
+}
+
+/* Accordion personalizado Pastel */
+.accordion-icebear .accordion-button {
+  background: linear-gradient(90deg, #bde0fe 0%, #cdb4db 100%);
+  color: var(--ib-plum-deep);
+  font-weight: 700;
+  border-radius: 0.95rem !important;
+}
+
+.accordion-icebear .accordion-button:not(.collapsed) {
+  background: linear-gradient(90deg, #bde0fe 0%, #cdb4db 100%);
+  color: var(--ib-plum-deep);
+  box-shadow: none;
+}
+
+/* Redes Sociales circulares Pastel */
+.social-circle-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ffafcc 0%, #bde0fe 100%);
+  color: var(--ib-plum-deep);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 1.2rem;
+  transition: transform 0.2s ease;
+}
+
+.social-circle-btn:hover {
+  transform: translateY(-3px) scale(1.06);
+  color: var(--ib-plum-deep);
+}
+
+/* Footer Pastel (.container-fluid.bg-dark.text-white adaptado a lavanda suave) */
+.footer-icebear {
+  background: linear-gradient(90deg, #6d597a 0%, #8e7dbe 100%) !important;
+  color: #ffffff;
+}
+
+.footer-social-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background-color: #fff9fb;
+  color: #6d597a;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: transform 0.2s ease;
+}
+
+.footer-social-icon:hover {
+  transform: scale(1.12);
+  background-color: #ffe5ec;
+  color: #b56576;
+}
+
+/* Custom Popover styling Pastel */
+.popover {
+  border: 2px solid #cdb4db;
+  border-radius: 0.95rem;
+  box-shadow: 0 10px 25px rgba(109, 89, 122, 0.2);
+}
+
+.popover-header {
+  background: linear-gradient(90deg, #ffafcc 0%, #cdb4db 100%);
+  color: var(--ib-plum-deep);
+  font-weight: 700;
+  border-top-left-radius: 0.8rem;
+  border-top-right-radius: 0.8rem;
+}
+
+.badge-pastel-tag {
+  background-color: #e0fbfc;
+  color: var(--ib-plum-deep);
+  border: 1px solid #bde0fe;
+}
